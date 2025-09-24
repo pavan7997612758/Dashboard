@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Page </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+</head>
+<body>
+    <div class="dashboard">
+        <!--Sidebar-->
+        <aside class="sidebar">
+            <div class="profile">
+                <div class="profile-info">
+                    <h3>Pavan Kumar</h3>
+                    <p>Chief Manager</p>
+                </div>
+            </div>
+            <nav class="menu">
+                <a href="#" class="active">Home</a>
+                <a href="#">Overview</a>
+                <a href="#">Payments</a>
+                <a href="#">Transactions</a>
+                <a href="#">History</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="Savings">
+                <div>
+                  <p>My Savings</p>
+                  <h3>$1,289.50</h3>
+                </div>
+            </div>
+        </aside>
+
+
+        <!--Main Content-->
+        <main class="main-content">
+            <header class="topbar">
+                <input type="text" placeholder="Search">
+                <div class="topbar-actions">
+                    <a href="#">Feedback</a>
+                    <a href="#">Help</a>
+                </div>
+            </header>
+
+            <section class="cards-grid">
+                <!--Spends Statistic-->
+                <div class="card spends">
+                    <div class="card-header">
+                        <h4>Spends Statistic</h4>
+                        <select>
+                            <option>Year</option>
+                            <option>Month</option>
+                        </select>
+                    </div>
+                    <canvas id="spendsChart">
+                    </canvas>
+                </div>
+
+                <!--Analytics-->
+                <div class="card analytics">
+                    <div class="card-header">
+                        <h4>Analytics</h4>
+                        <select>
+                            <option>January</option>
+                            <option>February</option>
+                            <option>March</option>
+                            <option>April</option>
+                            </select>
+                            </div>
+                            <canvas id="analyticsChart"></canvas>
+                            </div>
+
+
+                            <!--My Cards-->
+                            <div class="card mycards">
+                                <h4>My Cards</h4>
+                                <div class="transactions">
+                                    <h5>Transactions</h5>
+                                    <ul>
+                                        <li>Gym <span class="red">-$58.50</span></li>
+                                        <li>Grocery <span class="red">-$31.48</span></li>
+                                        <li>Apple iTunes <span class="red">-$7.00</span>li>
+                                        <li>Anna Lee <span class="green">+$160.00</span></li>
+                                        <li>Medicine <span class="red">-$14.00</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </select>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
